@@ -1,5 +1,5 @@
 {
-  "name": "agent-debugger",
+  "name": "@iflow-mcp/uncooe-agent-debugger",
   "version": "0.1.0",
   "description": "Runbook-driven backend incident investigation framework for AI agents",
   "private": false,
