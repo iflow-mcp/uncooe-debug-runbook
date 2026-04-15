@@ -40,7 +40,7 @@
     "demo:state-abnormal-cache-view": "tsx scripts/run-demo.mjs fixtures/cases/state-abnormal-cache-view",
     "benchmark": "tsx scripts/run-benchmark.mjs",
     "start:mcp": "node dist/mcp/server.js",
-    "prepack": "pnpm build"
+    "prepack": "npm run build"
   },
   "files": [
     "dist",
